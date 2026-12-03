@@ -1,22 +1,18 @@
 .st-key-quotation-workspace [data-testid="stVerticalBlock"] { gap: .75rem; }
 .st-key-quotation-workspace [data-testid="stHeading"] h3 {
-  color: #173653;
   font-size: 1.1rem;
   font-weight: 750;
   letter-spacing: -.01em;
   padding-block: .125rem;
 }
 .st-key-quotation-workspace :is(.st-key-quote-vendors,.st-key-quote-entry,.st-key-quote-statement) {
-  background: #fff;
   border-radius: .75rem;
 }
 .st-key-quotation-workspace [data-testid="stMetric"] {
   min-width: 0;
   border-radius: .7rem;
-  background: #fff;
 }
 .st-key-quotation-workspace [data-testid="stMetricValue"] {
-  color: #173653;
   font-size: clamp(1.2rem,2vw,1.6rem);
   font-weight: 750;
   font-variant-numeric: tabular-nums;
@@ -48,4 +44,3 @@
   box-shadow: 1px 0 #b9cadb;
   min-width: 90px;
 }
-
